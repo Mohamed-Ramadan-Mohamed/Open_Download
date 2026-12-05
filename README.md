@@ -10,6 +10,8 @@
 - **تحديث بنقرة واحدة:** زر **تحديث الأداتين** لجلب أحدث إصدار من `yt-dlp` في الخلفية والتحقق من جاهزية `FFmpeg`.
 - **توافق كامل مع أندرويد الحديث:** حفظ مباشر في مجلد `Downloads/OpenDownload` مع دعم Scoped Storage (Android 10+) وطلب الصلاحية تلقائيًا للإصدارات الأقدم
 - .
+
+
 ## صورة من التطبيق
 <p align="center">
   <img src="docs/screenshot.png" alt="Open Download Screenshot" width="280" />
