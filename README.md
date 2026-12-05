@@ -20,3 +20,7 @@ git clone https://github.com/<your-username>/Open-Download.git
 cd Open-Download
 gradle assembleDebug
 ```
+## صورة من التطبيق
+<p align="center">
+  <img src="docs/screenshot.png" alt="Open Download Screenshot" width="280" />
+</p>
