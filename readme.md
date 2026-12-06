@@ -1,10 +1,20 @@
-# Open Download
+<div align="center">
+  <img src="docs/logo.svg" alt="Open Download Logo" width="112" height="112" />
+  <h1>Open Download</h1>
+  <p><strong>تطبيق أندرويد حر ومفتوح المصدر لتنزيل الفيديوهات والصوتيات بأعلى جودة ودمجها تلقائيًا</strong></p>
 
-
-
-**تطبيق أندرويد حر ومفتوح المصدر لتنزيل الفيديوهات والصوتيات بأعلى جودة ودمجها تلقائيًا**
-
-**الإصدار:** `v3.0.0` • **الترخيص:** [GNU GPL-3.0](https://www.google.com/search?q=LICENSE) • **النظام:** Android 7.0+ (`API 24+`) • **اللغة:** Kotlin / Jetpack Compose • **اللغات:** 50 لغة
+  <p>
+    <a href="https://github.com/Mohamed-Ramadan-Mohamed/Open_Download/releases">
+      <img src="https://img.shields.io/badge/Version-v3.0.0-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Version 3.0.0" />
+    </a>
+    <a href="LICENSE">
+      <img src="https://img.shields.io/badge/License-GPL--3.0-16A34A?style=for-the-badge&logo=gnu&logoColor=white" alt="License GPL-3.0" />
+    </a>
+    <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
+    <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+    <img src="https://img.shields.io/badge/Languages-50-EA580C?style=for-the-badge" alt="50 Languages" />
+  </p>
+</div>
 
 ## 🌟 عن التطبيق
 
@@ -70,7 +80,9 @@
 
 ## 📱 لقطة من الواجهة
 
-
+<p align="center">
+  <img src="docs/screenshot.png" alt="Open Download UI Screenshot" width="290" />
+</p>
 
 ## 🛠️ البنية التقنية
 
@@ -102,7 +114,7 @@
 ## 💻 البناء من المصدر
 
 ```bash
-git clone https://github.com/Mohamed-Ramadan-Mohamed/Open_Download.git
+git clone [https://github.com/Mohamed-Ramadan-Mohamed/Open_Download.git](https://github.com/Mohamed-Ramadan-Mohamed/Open_Download.git)
 cd Open_Download
 ./gradlew assembleDebug
 ```
@@ -111,10 +123,12 @@ cd Open_Download
 
 ## 🤍 كلمة شكر ودعاء
 
-> **هذا العمل خالصٌ لوجه الله الكريم، مجاني ومفتوح المصدر للجميع.**
+> **هذا العمل خالصٌ لوجه الله الكريم، مجاني ومفتوح المصدر للجميع.**  
 > إن وجدتَ فيه نفعًا أو فائدة، فلا تنسَنا من صالح دعائك بظهر الغيب.
 
 ## 👨‍💻 المطور والترخيص
 
-- **تطوير:** محمد رمضان محمد (Mohamed Ramadan Mohamed)
-- **الترخيص:** مرخّص بموجب رخصة البرمجيات الحرة **GNU GPL-3.0** — متاح للاستخدام والتطوير مع حفظ حقوق المطور والمصدر.
+<div align="center">
+  <strong>تطوير:</strong> محمد رمضان محمد (Mohamed Ramadan Mohamed)<br/>
+  <sub>مرخّص بموجب رخصة البرمجيات الحرة <strong>GNU GPL-3.0</strong> — متاح للاستخدام والتطوير مع حفظ حقوق المطور والمصدر.</sub>
+</div>
