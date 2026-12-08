@@ -81,7 +81,11 @@
 ## 📱 لقطة من الواجهة
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="Open Download UI Screenshot" width="290" />
+ <img src="docs/screenshot_1.png" alt="Open Download UI Screenshot 1" width="290" />
+ <img src="docs/screenshot_2.png" alt="Open Download UI Screenshot 2" width="290" />
+ <img src="docs/screenshot_3.png" alt="Open Download UI Screenshot 3" width="290" />
+ <img src="docs/screenshot_4.png" alt="Open Download UI Screenshot 4" width="290" />
+ <img src="docs/screenshot_5.png" alt="Open Download UI Screenshot 5" width="290" />
 </p>
 
 ## 🛠️ البنية التقنية
